@@ -16,6 +16,38 @@
   ],
   "queue": [
     {
+      "slug": "video-to-storyboard",
+      "keyword": "video to storyboard",
+      "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 the More formats button writes a printable storyboard, one picture per shot, one page for every six pictures (Pro). Information gain: what ranks is AI storyboard generators that draw new frames from a script; this page is the reverse, a storyboard taken from a finished video, for editors and teachers who need to study or remake one. Free route: frames saved by hand into a grid. Do not name Premiere Pro or DaVinci Resolve. Nearest existing page: extract-slides-from-video (different job, slides not shots).",
+      "hub_section": "work",
+      "category": "Work",
+      "done": null
+    },
+    {
+      "slug": "video-to-flashcards",
+      "keyword": "turn a video into flashcards",
+      "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 there is a flashcards and a quiz AI kit: VideoDoc packs the video's words and pictures into one prompt file the reader pastes into their own ChatGPT or Claude; VideoDoc itself writes no cards. Information gain: honest about that split, show what the kit holds, how long videos are cut into parts, and the free route (a transcript pasted with a short prompt) with where it stops. Nearest existing page: course-video-to-study-notes; this one is cards and quizzes, not notes.",
+      "hub_section": "study",
+      "category": "Study",
+      "done": null
+    },
+    {
+      "slug": "video-to-epub-ebook",
+      "keyword": "convert video to ebook",
+      "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 More formats writes an EPUB for Apple Books, Kobo and Kindle (Pro), with the pictures and the words. Information gain: almost nothing ranks for reading a video as a book; show what the EPUB looks like on a reader, how Kindle takes an EPUB (link Amazon's own Send to Kindle page), and that pictures of slides stay pictures. Nearest existing page: youtube-video-to-pdf; queue only if that page does not already rank for ebook searches.",
+      "hub_section": "work",
+      "category": "Work",
+      "done": null
+    },
+    {
+      "slug": "tutorial-video-to-ai-skill",
+      "keyword": "turn a tutorial video into a Claude skill",
+      "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 the Video to AI Skill kit turns a tutorial into a skill file Claude or ChatGPT can follow every time. Information gain: brand new search with few real answers; show the file it makes, what a skill is in plain words, and that the reader's own assistant does the writing. Nearest existing page: feed-video-to-chatgpt-or-claude (one off question, not a reusable skill).",
+      "hub_section": "work",
+      "category": "Work",
+      "done": null
+    },
+    {
       "slug": "landscape-video-to-vertical",
       "keyword": "convert horizontal video to vertical",
       "angle": "Information gain: most tools crop the middle of the wide picture, which cuts the speaker out whenever they sit to one side. Show the four ways Video to shorts frames a tall clip (follow the face, show the whole picture, facecam on top, or stay where you drag it), the shapes it exports (1080x1920, square, 4:5, original), and when each one is the right pick. Free route: a phone editor's crop, and where it stops (one fixed crop for the whole clip). Honest: Lite takes videos up to 20 minutes with a small mark, Windows and Apple Silicon Mac only, and a screen recording with tiny text does not get readable by being made tall. Only videos the reader may use; link can-i-clip-someone-elses-youtube-video once. No existing page answers this search; the shorts pages cover finding moments, not the framing choice. Added by the Monday pass 2026-11-23.",
