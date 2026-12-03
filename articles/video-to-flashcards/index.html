@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turn a Video Into Flashcards for Anki or Quizlet</title>
+<meta name="description" content="Turn a lecture or YouTube video into flashcards to import into Anki or Quizlet. The free way with a transcript, a CSV that imports cleanly, and the limits.">
+
+<link rel="canonical" href="https://videostodoc.com/articles/video-to-flashcards/">
+<meta property="og:title" content="Turn a video into flashcards">
+<meta property="og:description" content="The free transcript way, a CSV that imports into Anki or Quizlet, and what an AI gets wrong about a video.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://videostodoc.com/articles/video-to-flashcards/">
+<meta property="og:image" content="https://videostodoc.com/assets/og.png">
+<meta property="og:site_name" content="VideoDoc">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F4F5F7">
+
+<link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="../../article.css">
+
+<script>
+  (function(){var e=document.documentElement;e.classList.add('js');var t=null;try{t=localStorage.getItem('vd-theme');}catch(x){}if(t!=='light'&&t!=='dark')t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';e.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]')||document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'#0E1217':'#F4F5F7');})();
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Article", "headline": "How to turn a video into flashcards you can import into Anki or Quizlet", "description": "Turn a lecture or YouTube video into flashcards to import into Anki or Quizlet. The free way with a transcript, a CSV that imports cleanly, and the limits.", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "author": {"@type": "Person", "name": "Inam Ul Haq"}, "publisher": {"@type": "Organization", "name": "VideoDoc", "logo": {"@type": "ImageObject", "url": "https://videostodoc.com/assets/og.png"}}, "image": ["https://videostodoc.com/assets/art/video-to-flashcards-hero-16x9.jpg", "https://videostodoc.com/assets/art/video-to-flashcards-hero-4x3.jpg", "https://videostodoc.com/assets/art/video-to-flashcards-hero-1x1.jpg"], "mainEntityOfPage": "https://videostodoc.com/articles/video-to-flashcards/"}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can I turn a video into flashcards for free?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, you can. Copy the transcript from YouTube's Show transcript panel, paste it into ChatGPT or Claude with a short instruction, and ask for a CSV. It works best on videos under about half an hour."}}, {"@type": "Question", "name": "Does VideoDoc make the flashcards itself?", "acceptedAnswer": {"@type": "Answer", "text": "No. VideoDoc has no AI that writes. It writes the prompt file with the video's words and times, and your own ChatGPT or Claude writes the cards from it."}}, {"@type": "Question", "name": "Can I import the cards into Anki and Quizlet?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, both take them. Anki imports the CSV through File and Import, and you map the columns to Front, Back and Tags. Quizlet's import box wants only a term and a definition per line, so keep just those two columns for it."}}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://videostodoc.com/"}, {"@type": "ListItem", "position": 2, "name": "Articles", "item": "https://videostodoc.com/articles/"}, {"@type": "ListItem", "position": 3, "name": "How to turn a video into flashcards you can import into Anki or Quizlet"}]}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Organization", "name": "VideoDoc", "url": "https://videostodoc.com/", "logo": {"@type": "ImageObject", "url": "https://videostodoc.com/assets/og.png"}, "founder": {"@type": "Person", "name": "Inam Ul Haq", "url": "https://designesh.com/about"}, "sameAs": ["https://designesh.com/", "https://designesh.gumroad.com", "https://www.youtube.com/@DesigneshYT", "https://x.com/designeshYT", "https://www.upwork.com/freelancers/~01450d7fa89e21b80f"]}
+</script>
+</head>
+<body>
+
+<a class="skip" href="#top">Skip to content</a>
+
+<nav class="nav" id="nav">
+  <a class="brand" href="../../" aria-label="VideoDoc home">
+    <span class="mark" aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.6" fill="#fff" stroke="none"/></svg></span>
+    <span class="wm">VideoDoc</span>
+  </a>
+  <div class="navlinks" id="navlinks">
+    <a href="../">Articles</a>
+    <a href="../../#features">Features</a>
+    <a href="../../#pricing">Pricing</a>
+    <a href="../../#faq">FAQ</a>
+    <a class="mobonly" href="../../try/">Try free in your browser</a>
+  </div>
+  <span class="navspacer"></span>
+  <div class="navcta">
+    <button class="themetoggle" id="theme" aria-label="Toggle theme" title="Toggle theme">
+      <svg class="sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
+    </button>
+    <a class="btn ghost" href="../../try/">Try free</a>
+    <a class="btn solid" href="https://designesh.gumroad.com/l/videodoc/GTA6">Get Pro</a>
+    <button class="menutoggle" id="menu" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+    </button>
+  </div>
+</nav>
+
+<main id="top">
+  <div class="wrap">
+
+    <div class="crumbs"><a class="tilde" href="../../">~</a><span class="sep">/</span><a href="../">articles</a><span class="sep">/</span><span class="here">video-to-flashcards</span></div>
+
+    <figure class="arthero">
+      <picture>
+        <source type="image/avif" srcset="../../assets/art/video-to-flashcards-hero-640.avif 640w, ../../assets/art/video-to-flashcards-hero-960.avif 960w, ../../assets/art/video-to-flashcards-hero-1280.avif 1280w" sizes="(max-width: 720px) 100vw, 960px">
+        <source type="image/webp" srcset="../../assets/art/video-to-flashcards-hero-640.webp 640w, ../../assets/art/video-to-flashcards-hero-960.webp 960w, ../../assets/art/video-to-flashcards-hero-1280.webp 1280w" sizes="(max-width: 720px) 100vw, 960px">
+        <img src="../../assets/art/video-to-flashcards-hero.jpg" alt="A stack of flashcards on a desk next to an open laptop" width="1280" height="714" loading="eager" fetchpriority="high" decoding="async">
+      </picture>
+    </figure>
+
+    <article class="art">
+      <header class="art-head">
+        <span class="cat">Study</span>
+        <h1>How to turn a video into flashcards you can import into Anki or Quizlet</h1>
+        <div class="art-meta"><span class="who"><a href="https://designesh.com/about" rel="author">Inam Ul Haq</a></span><span class="dotsep">·</span><span>Updated December 4, 2026</span><span class="dotsep">·</span><span>5 min read</span></div>
+      </header>
+
+      <div class="answer">
+        <span class="lbl">The short answer</span>
+        <p>To turn a video into flashcards, you get the video's words as text, give them to an AI assistant like ChatGPT or Claude with a clear instruction, and ask for the cards as a CSV file. Anki and Quizlet can both import that. The free way is a copied transcript and a short prompt. VideoDoc Pro writes the whole prompt file for you, with the times and long videos split into parts.</p>
+      </div>
+
+      <div class="prose">
+        <p>You have a two hour lecture, an exam in ten days, and you know from experience that watching it again will not stick. Flashcards work because they make you pull the answer out of your own head. The slow part is writing them, and that is the part an AI assistant can do well, if it gets the right text and the right instruction.</p>
+
+        <p>Most pages that rank for this are AI tools that take a link and hand back a deck. I build a small desktop tool called VideoDoc, and since version 0.4.0 it has a flashcards kit. <strong>VideoDoc does not write the cards itself.</strong> It packs the video's words and times into one prompt file, and you paste that into your own ChatGPT or Claude. I will show the free way first, then what the kit holds, then how to get the cards into Anki and Quizlet without a mess.</p>
+
+        <h2 id="the-free-way-a-transcript-and-a-short-prompt">The free way: a transcript and a short prompt</h2>
+
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="../../assets/art/video-to-flashcards-transcript-cards-640.avif 640w, ../../assets/art/video-to-flashcards-transcript-cards-960.avif 960w, ../../assets/art/video-to-flashcards-transcript-cards-1280.avif 1280w" sizes="(max-width: 720px) 100vw, 960px">
+            <source type="image/webp" srcset="../../assets/art/video-to-flashcards-transcript-cards-640.webp 640w, ../../assets/art/video-to-flashcards-transcript-cards-960.webp 960w, ../../assets/art/video-to-flashcards-transcript-cards-1280.webp 1280w" sizes="(max-width: 720px) 100vw, 960px">
+            <img src="../../assets/art/video-to-flashcards-transcript-cards.jpg" alt="A laptop screen with lines of transcript on one side and a column of flashcards on the other" width="1280" height="714" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+
+        <ol>
+          <li>On YouTube, open the description under the video and click Show transcript. Copy the whole panel, times included.</li>
+          <li>Paste it into ChatGPT or Claude, with this line above it: <code>Make 30 flashcards from this transcript. One idea per card. Use only what is in the text. Give them as CSV with the header Front,Back,Tag,Time.</code></li>
+          <li>Copy the CSV the assistant gives you into a plain text file and save it as cards.csv, in UTF-8.</li>
+        </ol>
+
+        <p>This costs nothing and it works well for a 20 minute video. It starts to break on long ones. A long transcript is more text than one message can comfortably hold, so the assistant either refuses it or quietly writes cards from the first part only. And a video file on your own computer has no Show transcript button, so you first need a transcript from somewhere else.</p>
+
+        <h2 id="what-the-videodoc-flashcards-kit-holds">What the VideoDoc flashcards kit holds</h2>
+
+        <p>In VideoDoc you first make a document from the video, from a public link or a file on your computer. Then you click More formats on it and tick Flashcards under the AI kits. It writes a file called PROMPT.md in a folder named ai-kits/flashcards, and you paste the whole file into your assistant.</p>
+
+        <div class="tablewrap"><table>
+            <thead><tr><th>Part of the prompt file</th><th>What it says</th></tr></thead>
+            <tbody>
+              <tr><td>The task</td><td>Make 25 to 40 flashcards, one idea per card, questions that test understanding and not tiny details, no duplicates</td></tr>
+              <tr><td>The format</td><td>A CSV in one code block with the header Front,Back,Tag,Time, every field in double quotes</td></tr>
+              <tr><td>The rules</td><td>Use only the transcript, write Not in the video instead of guessing, keep the times next to the points</td></tr>
+              <tr><td>The transcript</td><td>Every part of the video with its time, between two marked lines so the AI treats it as data and not as orders</td></tr>
+            </tbody>
+        </table></div>
+
+        <p>The Time column is the part I care about most. When a card looks wrong, you jump to that moment in the video and check what was really said, instead of trusting the AI. There is also a Quiz kit next to it, which asks for 10 multiple choice questions, 5 short answer questions and an answer key with the time each answer comes from.</p>
+
+        <p>For a very long video, the kit cuts the transcript into parts of up to 18,000 words, saved as PROMPT-1-of-3.md and so on. The first part tells the assistant not to answer yet, and the last part tells it to make the cards now. That is how a full day of recorded lectures can still end up as one deck, made from the whole thing.</p>
+
+        <h2 id="how-do-i-get-the-cards-into-anki-or-quizlet">How do I get the cards into Anki or Quizlet?</h2>
+
+        <figure class="shot">
+          <picture>
+            <source type="image/avif" srcset="../../assets/art/video-to-flashcards-study-session-640.avif 640w, ../../assets/art/video-to-flashcards-study-session-960.avif 960w, ../../assets/art/video-to-flashcards-study-session-1280.avif 1280w" sizes="(max-width: 720px) 100vw, 960px">
+            <source type="image/webp" srcset="../../assets/art/video-to-flashcards-study-session-640.webp 640w, ../../assets/art/video-to-flashcards-study-session-960.webp 960w, ../../assets/art/video-to-flashcards-study-session-1280.webp 1280w" sizes="(max-width: 720px) 100vw, 960px">
+            <img src="../../assets/art/video-to-flashcards-study-session.jpg" alt="A phone on a desk showing one flashcard ready to review" width="1280" height="714" loading="lazy" decoding="async">
+          </picture>
+        </figure>
+
+        <p>In Anki, open File, then Import, and pick cards.csv. Delete the first line, the one that says Front,Back,Tag,Time, before you import, or Anki may turn it into a card. In the import screen, map the first column to Front, the second to Back and the third to Tags. The Basic note type has no field for the time, so either add a field called Time or leave that column out. The <a href="https://docs.ankiweb.net/importing/text-files.html">Anki manual on importing text files</a> shows every option on that screen.</p>
+
+        <p>Quizlet is simpler and stricter. Its import box takes a term and a definition per line, as described on <a href="https://help.quizlet.com/hc/en-us/articles/360029977151-Creating-sets-by-importing-content">Quizlet's own help page about importing</a>. So ask the assistant for the same cards again with only the front and the back, a tab between them and no quotes, and paste that in.</p>
+
+        <div class="tablewrap"><table>
+            <thead><tr><th>Way</th><th>What you get</th><th>Where it stops</th></tr></thead>
+            <tbody>
+              <tr><td>YouTube transcript and a prompt, free</td><td>A CSV deck for a short video</td><td>Long videos get cut off, and local files have no transcript button</td></tr>
+              <tr><td>AI flashcard websites</td><td>A deck from a link, sometimes with a daily limit</td><td>You upload the video or link to their server, and you cannot see the prompt</td></tr>
+              <tr><td>VideoDoc flashcards kit, Pro</td><td>A ready prompt file with times, long videos split into parts</td><td>You still need your own ChatGPT or Claude to write the cards</td></tr>
+            </tbody>
+        </table></div>
+
+        <div class="callout">
+          <span class="lbl">Honest limits</span>
+          <p>The flashcards kit is made from the spoken words only. If a teacher shows a formula on a slide and never says it out loud, it will not be on a card, so for slide heavy lectures also keep the PDF with the pictures. The cards are only as good as what the speech engine heard and what your AI writes, so check names, numbers and formulas against the time on the card. Links work for public videos only, and a file on your own computer always works.</p>
+        </div>
+
+        <div class="ctabox">
+          <div class="halo" aria-hidden="true"></div>
+          <span class="k">One lecture, one deck</span>
+          <h3>Make the flashcard prompt for the lecture you keep putting off.</h3>
+          <p>The AI kits are part of Pro, which is a one time payment, on Windows and Apple Silicon Macs. GTA 6 week: the Pro button below adds code GTA6, which takes 50% off for the first 100 buyers.</p>
+          <div class="row">
+            <a class="btn solid" href="../../try/">Try free in your browser</a>
+            <a class="btn onink" href="https://designesh.gumroad.com/l/videodoc/GTA6">Get Pro · lifetime</a>
+          </div>
+        </div>
+
+        <h2 id="faq-h">Quick questions</h2>
+        <div class="faq" id="faqlist">
+          <details open>
+            <summary>Can I turn a video into flashcards for free?</summary>
+            <p>Yes, you can. Copy the transcript from YouTube's Show transcript panel, paste it into ChatGPT or Claude with a short instruction, and ask for a CSV. It works best on videos under about half an hour.</p>
+          </details>
+          <details>
+            <summary>Does VideoDoc make the flashcards itself?</summary>
+            <p>No. VideoDoc has no AI that writes. It writes the prompt file with the video's words and times, and your own ChatGPT or Claude writes the cards from it.</p>
+          </details>
+          <details>
+            <summary>Can I import the cards into Anki and Quizlet?</summary>
+            <p>Yes, both take them. Anki imports the CSV through File and Import, and you map the columns to Front, Back and Tags. Quizlet's import box wants only a term and a definition per line, so keep just those two columns for it.</p>
+          </details>
+        </div>
+
+        <p>Tonight, take the one lecture you are most worried about, make 30 cards from it, and do the first ten before you sleep.</p>
+      </div>
+
+      <section class="related">
+        <div class="rk">Keep reading</div>
+        <div class="relgrid">
+          <a class="artcard" href="../course-video-to-study-notes/">
+            <span class="t">Turn any course video into study notes you can search</span>
+            <p>That course you bought becomes searchable study notes with the slides included: transcript, captures and times</p>
+            <span class="meta"><span>STUDENTS · 6 min</span><span class="go">→</span></span>
+          </a>
+          <a class="artcard" href="../study-from-youtube-with-ai/">
+            <span class="t">How to study from YouTube with AI</span>
+            <p>The exact setup I use every day: YouTube video in, private document out, AI tutor on top. Steps, prompts and t</p>
+            <span class="meta"><span>STUDENTS · 6 min</span><span class="go">→</span></span>
+          </a>
+          <a class="artcard" href="../feed-a-long-video-to-claude/">
+            <span class="t">How to give Claude a long video without losing what was on screen</span>
+            <p>A 3 hour video is about 29,000 words, and Claude holds that easily. The pictures are what break. What fits, th</p>
+            <span class="meta"><span>GUIDE · 8 min</span><span class="go">→</span></span>
+          </a>
+        </div>
+      </section>
+
+      <div class="bio">
+        <span class="avatar" aria-hidden="true"><img src="../../assets/designesh-mark.svg" alt=""></span>
+        <div>
+          <div class="name">Inam Ul Haq</div>
+          <p>I am a telecom engineer and business analyst from Pakistan, and I build small honest desktop tools under <a href="https://designesh.gumroad.com">Designesh</a>. I made VideoDoc because I wanted my AI to read the lectures I study from. Everything here is tested on my own machine first.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <span class="foot-brand">
+          <span class="mark" aria-hidden="true"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="2.6" fill="#fff" stroke="none"/></svg></span>
+          <span class="wm">VideoDoc</span>
+        </span>
+        <p class="tag">Turn any video into an AI-ready document, privately on your own machine.</p>
+        <p class="by"><img src="../../assets/designesh-mark.svg" width="14" height="14" alt="" style="vertical-align:-2px;margin-right:6px;opacity:.85">A tool by <a href="https://designesh.gumroad.com">Inam Ul Haq · Designesh</a></p>
+      </div>
+      <div>
+        <h3>Product</h3>
+        <ul>
+          <li><a href="../../try/">Try free</a></li>
+          <li><a href="https://designesh.gumroad.com/l/videodoc/GTA6">Get Pro</a></li>
+          <li><a href="../../#pricing">VideoDoc for Android</a></li>
+          <li><a href="../../#features">Features</a></li>
+          <li><a href="../../#pricing">Pricing</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Learn</h3>
+        <ul>
+          <li><a href="../">All articles</a></li>
+          <li><a href="../../#how">How it works</a></li>
+          <li><a href="../../#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Support</h3>
+        <ul>
+          <li><a href="../../support/">Help &amp; fixes</a></li>
+          <li><a href="https://designesh.gumroad.com/l/videodoc/GTA6">Buy on Gumroad</a></li>
+          <li><a href="mailto:inam4ch@gmail.com">Email support</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      <span>© <span id="year">2026</span> Inam Ul Haq.</span>
+      <span>VideoDoc runs 100% on your own machine · not affiliated with YouTube.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var doc=document.documentElement,btn=document.getElementById('theme'),meta=document.querySelector('meta[name="theme-color"]');
+  function cur(){return doc.getAttribute('data-theme')||'light'}
+  function sync(){var d=cur()==='dark';if(btn){btn.setAttribute('aria-pressed',d?'true':'false');btn.setAttribute('aria-label',d?'Switch to light mode':'Switch to dark mode');}if(meta){meta.setAttribute('content',d?'#0E1217':'#F4F5F7');}}
+  sync();if(btn){btn.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';doc.setAttribute('data-theme',n);try{localStorage.setItem('vd-theme',n)}catch(e){}sync();});}
+  var nav=document.getElementById('nav');function os(){nav.classList.toggle('stuck',window.scrollY>8)}os();window.addEventListener('scroll',os,{passive:true});
+  var menu=document.getElementById('menu');function sm(o){nav.classList.toggle('mobile-open',o);if(menu)menu.setAttribute('aria-expanded',o?'true':'false')}
+  if(menu){menu.addEventListener('click',function(){sm(!nav.classList.contains('mobile-open'))});}
+  document.querySelectorAll('.navlinks a').forEach(function(a){a.addEventListener('click',function(){sm(false)})});
+  var f=document.querySelectorAll('#faqlist details');f.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)f.forEach(function(o){if(o!==d)o.open=false})})});
+  /* Count the stat numbers up once, when they scroll into view. If there is
+     no IntersectionObserver, or the reader asked for reduced motion, the
+     final number is already in the HTML and nothing happens. */
+  (function(){
+    var grids = document.querySelectorAll('.statgrid[data-count]');
+    if (!grids.length) return;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (still || !('IntersectionObserver' in window)) return;
+    function run(el){
+      var raw = el.getAttribute('data-to') || '';
+      var target = parseFloat(raw.replace(/[^0-9.]/g, ''));
+      if (!isFinite(target) || target <= 0) return;
+      var suffix = raw.replace(/[0-9.,]/g, '');
+      var t0 = null, dur = 900;
+      function tick(ts){
+        if (t0 === null) t0 = ts;
+        var k = Math.min(1, (ts - t0) / dur);
+        var eased = 1 - Math.pow(1 - k, 3);
+        var v = target * eased;
+        el.textContent = (target % 1 ? v.toFixed(1) : Math.round(v)).toLocaleString() + suffix;
+        if (k < 1) requestAnimationFrame(tick);
+        else el.textContent = raw;
+      }
+      requestAnimationFrame(tick);
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if (!e.isIntersecting) return;
+        io.unobserve(e.target);
+        e.target.querySelectorAll('.n[data-to]').forEach(run);
+      });
+    }, {threshold: 0.35});
+    grids.forEach(function(g){ io.observe(g); });
+  })();
+
+  var y=document.getElementById('year');if(y)y.textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>

@@ -29,7 +29,7 @@
       "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 there is a flashcards and a quiz AI kit: VideoDoc packs the video's words and pictures into one prompt file the reader pastes into their own ChatGPT or Claude; VideoDoc itself writes no cards. Information gain: honest about that split, show what the kit holds, how long videos are cut into parts, and the free route (a transcript pasted with a short prompt) with where it stops. Nearest existing page: course-video-to-study-notes; this one is cards and quizzes, not notes.",
       "hub_section": "study",
       "category": "Study",
-      "done": null
+      "done": "2026-12-03"
     },
     {
       "slug": "video-to-epub-ebook",
