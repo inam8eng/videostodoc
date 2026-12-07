@@ -37,7 +37,7 @@
       "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 More formats writes an EPUB for Apple Books, Kobo and Kindle (Pro), with the pictures and the words. Information gain: almost nothing ranks for reading a video as a book; show what the EPUB looks like on a reader, how Kindle takes an EPUB (link Amazon's own Send to Kindle page), and that pictures of slides stay pictures. Nearest existing page: youtube-video-to-pdf; queue only if that page does not already rank for ebook searches.",
       "hub_section": "work",
       "category": "Work",
-      "done": null
+      "done": "2026-12-07"
     },
     {
       "slug": "tutorial-video-to-ai-skill",
