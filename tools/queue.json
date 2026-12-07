@@ -16,6 +16,30 @@
   ],
   "queue": [
     {
+      "slug": "video-to-srt-subtitle-file",
+      "keyword": "make an SRT subtitle file from a video",
+      "angle": "Added by the Monday pass 2026-12-07. Since v0.4.0 More formats writes SRT and VTT subtitle files, and both are free in Lite. Information gain: most free subtitle sites upload the video or cap the length; show what a real SRT line looks like, SRT against VTT in plain words, and how to upload one in YouTube Studio (link YouTube's own help page). Nearest existing page: gta-6-subtitles-for-your-clips (GTA clips only, so this general page does not compete with it).",
+      "hub_section": "start",
+      "category": "Guide",
+      "done": null
+    },
+    {
+      "slug": "video-to-mind-map",
+      "keyword": "turn a video into a mind map",
+      "angle": "Added by the Monday pass 2026-12-07. Since v0.4.0 the Mind map kit makes your own AI draw the video as an outline and as Mermaid code. Information gain: mind map sites generate a picture you cannot edit; show the Mermaid code, a free place to render it, and that the AI does the drawing from the video's words. Nearest existing page: course-video-to-study-notes (notes, not a map).",
+      "hub_section": "study",
+      "category": "Study",
+      "done": null
+    },
+    {
+      "slug": "screen-recording-to-automation-script",
+      "keyword": "turn a screen recording into an automation script",
+      "angle": "Added by the Monday pass 2026-12-07. Since v0.4.0 the Record once, get a robot kit makes your own AI write a Python, AutoHotkey or Excel macro script from a screen recording of a task. Information gain: almost no page shows this route; be plain that the AI writes the script, it must be tested on a copy, and clicks it cannot see in the pictures are guesses. Nearest existing page: video-to-sop-with-screenshots (a written procedure, not a script); queued topic tutorial-video-to-ai-skill is a skill file, not a script.",
+      "hub_section": "work",
+      "category": "Work",
+      "done": null
+    },
+    {
       "slug": "video-to-storyboard",
       "keyword": "video to storyboard",
       "angle": "Added by the Monday pass 2026-11-30. Since v0.4.0 the More formats button writes a printable storyboard, one picture per shot, one page for every six pictures (Pro). Information gain: what ranks is AI storyboard generators that draw new frames from a script; this page is the reverse, a storyboard taken from a finished video, for editors and teachers who need to study or remake one. Free route: frames saved by hand into a grid. Do not name Premiere Pro or DaVinci Resolve. Nearest existing page: extract-slides-from-video (different job, slides not shots).",

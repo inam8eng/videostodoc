@@ -76,7 +76,7 @@
 - [How to turn a Kaltura lecture into notes, when the course player has no download button](https://videostodoc.com/articles/kaltura-lecture-to-notes/): Kaltura lecture with no download button? Why the course player is view only, the free transcript you can search and save, and notes that keep the slides.
 - [How to turn a YouTube video into a Notion page, pictures included](https://videostodoc.com/articles/youtube-video-to-notion/): Turn a YouTube video into a Notion page with the words, timestamps and screen pictures. The free way, the zip import that keeps the images, and the limits.
 - [How to cite a video with timestamps, and get the second right](https://videostodoc.com/articles/how-to-cite-a-video-with-timestamps/): The exact timestamp format for APA, MLA and Chicago, and how to find the right second, so a reader can land on the moment you quoted and check it.
-- [How to convert a video to a Word document and keep the pictures](https://videostodoc.com/articles/convert-video-to-word-document/): A video cannot become a Word file on its own. Get the words free, or keep the screen pictures too with a PDF or Markdown step. The steps and the limits.
+- [How to convert a video to a Word document and keep the pictures](https://videostodoc.com/articles/convert-video-to-word-document/): VideoDoc Pro now saves a video as a Word file with its words and screen pictures. Or do it free in two steps through a PDF or Markdown file. Steps and limits.
 - [How to turn your own GTA 6 gameplay video into a written guide](https://videostodoc.com/articles/gta-6-guide-from-your-gameplay-video/): GTA 6 comes out on 19 November. Turn your own gameplay video into the written guide people search for, free or with a tool, and what a tool cannot do for you.
 - [How to convert a video to a Google Doc and keep the pictures](https://videostodoc.com/articles/convert-video-to-google-docs/): Google Docs cannot open a video, and its PDF route has a 2 MB tip. Here is the free way to get the words in, and the way to bring the screen pictures too.
 - [How to find the clip moments in a long GTA 6 stream without watching all of it](https://videostodoc.com/articles/gta-6-stream-find-clip-moments/): Find the moments worth clipping in a four hour GTA 6 stream by reading its transcript with timestamps, what clipping really pays, and how to spot a fake offer.
@@ -89,6 +89,11 @@
 - [How to start clipping: the honest setup for a beginner](https://videostodoc.com/articles/how-to-start-clipping/): The setup and the daily routine for a new clipper: get permission first, find the moments, cut vertical with captions, add your own hook, track results.
 - [How to clip YouTube videos for TikTok the right way](https://videostodoc.com/articles/clip-youtube-videos-for-tiktok/): Can you clip YouTube videos for TikTok? Yes for your own, and with a written yes for someone else's. The rule, the steps, a free way, and where each one stops.
 - [Can I clip someone else's YouTube video? The four cases](https://videostodoc.com/articles/can-i-clip-someone-elses-youtube-video/): Can you clip someone else's YouTube video? Only with the owner's yes. The four cases, what credit and fair use do not cover, and how to ask in writing.
+- [How to turn a video into an Excel spreadsheet you can sort and filter](https://videostodoc.com/articles/video-to-excel-spreadsheet/): A video can become an Excel sheet with one row for every shot: the time, the words and a small picture. The free CSV way, and what Excel cannot get.
+- [How to convert a video into PowerPoint slides you can actually edit](https://videostodoc.com/articles/video-to-powerpoint-slides/): Turn a video into a PowerPoint deck with one slide for every shot, the picture on the left and the words on the right. The free way, and what stays a picture.
+- [How to turn a finished video into a storyboard you can print](https://videostodoc.com/articles/video-to-storyboard/): Turn a finished video into a printable storyboard, one picture per shot with its time and the words said over it. A free FFmpeg way, and where it stops.
+- [How to turn a video into flashcards you can import into Anki or Quizlet](https://videostodoc.com/articles/video-to-flashcards/): Turn a lecture or YouTube video into flashcards to import into Anki or Quizlet. The free way with a transcript, a CSV that imports cleanly, and the limits.
+- [How to convert a video into an ebook you can read on a Kindle or Kobo](https://videostodoc.com/articles/video-to-epub-ebook/): Turn a lecture or YouTube video into an EPUB ebook you can read on a Kindle, Kobo or Apple Books. The free way, what the file holds, and the limits.
 
 ## Facts
 
@@ -96,6 +101,7 @@
 - Private or paywalled videos: save the file yourself and drop it in, everything runs locally.
 - Output is one document: a timestamped transcript plus the on-screen content captured as images, as PDF and Markdown.
 - Every frame as images is its own mode: the whole video saved as timestamped pictures at 1, 2 or 4 a second, exact repeats of the previous frame dropped, with a CSV index and no transcript.
+- Every finished document has a More formats button: Word with the pictures, PowerPoint, Excel, an EPUB ebook and more. The free formats are SRT, VTT, CSV and JSON; the rest are Pro.
 - Faces can be blacked out in solid black, in the saved frames and in the document's pictures, on your own computer.
 - The free browser version handles your own files, words only, no links and no screenshots.
 - One payment, no subscription, no metered usage, no account.
