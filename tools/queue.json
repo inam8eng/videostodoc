@@ -21,7 +21,7 @@
       "angle": "Added by the Monday pass 2026-12-07. Since v0.4.0 More formats writes SRT and VTT subtitle files, and both are free in Lite. Information gain: most free subtitle sites upload the video or cap the length; show what a real SRT line looks like, SRT against VTT in plain words, and how to upload one in YouTube Studio (link YouTube's own help page). Nearest existing page: gta-6-subtitles-for-your-clips (GTA clips only, so this general page does not compete with it).",
       "hub_section": "start",
       "category": "Guide",
-      "done": null
+      "done": "2026-12-10"
     },
     {
       "slug": "video-to-mind-map",
