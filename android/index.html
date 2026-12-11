@@ -18,7 +18,7 @@
 <meta name="theme-color" content="#F4F5F7">
 <link rel="stylesheet" href="../style.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VideoDoc for Android","applicationCategory":"MultimediaApplication","operatingSystem":"Android 10 or newer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Paste a link from YouTube, Instagram, TikTok, Facebook or X. Save the video, get the text, or get a document with pictures, on your Android phone.","url":"https://videostodoc.com/android/","downloadUrl":"https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.1.0/VideoDoc-Android-1.1.0.apk","fileSize":"74 MB","softwareVersion":"1.1.0"}
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"VideoDoc for Android","applicationCategory":"MultimediaApplication","operatingSystem":"Android 10 or newer","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Paste a link from YouTube, Instagram, TikTok, Facebook or X. Save the video, get the text, or get a document with pictures, on your Android phone.","url":"https://videostodoc.com/android/","downloadUrl":"https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.2.0/VideoDoc-Android-1.2.0.apk","fileSize":"75 MB","softwareVersion":"1.2.0"}
 </script>
 <script>
   (function(){var e=document.documentElement;e.classList.add('js');var t=null;try{t=localStorage.getItem('vd-theme');}catch(x){}if(t!=='light'&&t!=='dark')t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';e.setAttribute('data-theme',t);var m=document.querySelector('meta[name="theme-color"]')||document.querySelector('meta[name=theme-color]');if(m)m.setAttribute('content',t==='dark'?'#0E1217':'#F4F5F7');})();
@@ -37,6 +37,8 @@
   .card h2{font-family:var(--font-display);font-size:20px;margin:0 0 10px}
   .card p{color:var(--text-2);font-size:14.5px;line-height:1.65;margin:0 0 10px}
   .card p:last-child{margin-bottom:0}
+  .card ul{margin:0;padding-left:20px;color:var(--text-2);font-size:14.5px;line-height:1.65}
+  .card li{margin-bottom:6px}
   .cmp{width:100%;border-collapse:collapse;font-size:14.5px;margin:6px 0 12px}
   .cmp th,.cmp td{padding:11px 10px;border-bottom:1px solid var(--border);text-align:left;vertical-align:top}
   .cmp th{font-family:var(--font-mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--text-3);font-weight:700}
@@ -69,7 +71,7 @@
       <svg class="moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3 7 7 0 0 0 21 12.8z"/></svg>
     </button>
     <a class="btn ghost" href="../">Home</a>
-    <a class="btn solid" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.1.0/VideoDoc-Android-1.1.0.apk">Download</a>
+    <a class="btn solid" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.2.0/VideoDoc-Android-1.2.0.apk">Download</a>
   </div>
 </nav>
 
@@ -81,11 +83,23 @@
       <h1>VideoDoc on your <span class="grad-text">Android</span> phone.</h1>
       <p class="lede">Paste a link from YouTube, Instagram, TikTok, Facebook or X. Save the video, get the text, or get a document with the video's pictures. You can also pick a video from your phone and turn it into text, or make vertical shorts with captions for TikTok, Reels and Shorts.</p>
       <div class="get">
-        <a class="btn solid big" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.1.0/VideoDoc-Android-1.1.0.apk">Download for Android</a>
-        <span class="meta">Version 1.1.0 · 74 MB · Android 10 or newer</span>
-        <span class="alt">Older phone and it won't install? <a href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.1.0/VideoDoc-Android-1.1.0-all-phones.apk">Use this file instead</a> (202 MB).</span>
+        <a class="btn solid big" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.2.0/VideoDoc-Android-1.2.0.apk">Download for Android</a>
+        <span class="meta">Version 1.2.0 · 75 MB · Android 10 or newer</span>
+        <span class="alt">Older phone and it won't install? <a href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.2.0/VideoDoc-Android-1.2.0-all-phones.apk">Use this file instead</a> (202 MB).</span>
       </div>
     </section>
+
+    <div class="card">
+      <h2>New in 1.2.0</h2>
+      <ul>
+        <li>Each best moment shows once. Pick its length, then add it to your shorts and export them all in one go.</li>
+        <li>Cut with words: long press a word, tap another one, then keep or remove that piece. Put it back any time, and fix a word VideoDoc heard wrong.</li>
+        <li>Your frame can move: set it at one moment, move it at the next, with a cut or a smooth move.</li>
+        <li>Cam and screen: your face on top, at the bottom or floating over the screen, square or round.</li>
+        <li>Fixed: a video or link you pick on Home now goes straight into Make shorts.</li>
+        <li>Already have VideoDoc? Install this file over it. Your files and your key stay.</li>
+      </ul>
+    </div>
 
     <div class="card">
       <h2>Two versions, in plain words</h2>
@@ -126,13 +140,13 @@
     <div class="card">
       <h2>For the careful</h2>
       <p>The app is signed by Designesh. If you want to check the file you downloaded, its SHA-256 is:</p>
-      <p class="sum">VideoDoc-Android-1.1.0.apk: db8dc06daf0ba7cb032ba9014dff669ab0f5c2190a6498805b971fd66ee9a10d</p>
-      <p class="sum">VideoDoc-Android-1.1.0-all-phones.apk: d3cf924d9e6286952585a168427af1428e29a27c812518fe72276b30e7616641</p>
+      <p class="sum">VideoDoc-Android-1.2.0.apk: a13b4f6aaa788c52000f4b9405c93e1d950dab4194c55823c4c689b890b774ec</p>
+      <p class="sum">VideoDoc-Android-1.2.0-all-phones.apk: ca6e7db46fc9d2318f1f823c6434807ca6f2bc8d1c8891bc772fcc773803672e</p>
       <p>Something not working? Email <a href="mailto:inam4ch@gmail.com">inam4ch@gmail.com</a> with a screenshot and I will fix it.</p>
     </div>
 
     <div class="foot-cta">
-      <a class="btn solid big" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.1.0/VideoDoc-Android-1.1.0.apk">Download VideoDoc for Android</a>
+      <a class="btn solid big" href="https://github.com/inam8eng/videodoc-releases/releases/download/android-v1.2.0/VideoDoc-Android-1.2.0.apk">Download VideoDoc for Android</a>
     </div>
   </div>
 </main>
